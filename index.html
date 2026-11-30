@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BhashaSetu AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo"><span class="bridge">ಸೇತು</span> BhashaSetu AI</div>
+  <div><button id="help" class="ghost">❓ Help</button> <button id="startOver" class="ghost">Start over</button></div>
+</header>
+<main>
+  <div class="langs" id="langs"></div>
+  <ol class="progress" id="progress"></ol>
+  <div class="banner" id="banner" hidden></div>
+  <section class="say">
+    <p id="bubble" aria-live="polite"></p>
+    <button id="replay" class="ghost">Replay</button>
+  </section>
+  <div class="micwrap">
+    <button id="mic" class="mic" aria-label="Microphone">🎤</button>
+    <div id="status" class="status"></div>
+  </div>
+  <section id="panel" class="panel"></section>
+</main>
+<footer>Demo only: mock data. No real payment, no real SMS, no PIN, OTP or password.</footer>
+<script src="app.js"></script>
+</body>
+</html>
